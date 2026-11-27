@@ -1,0 +1,308 @@
+# Basic variable declaration
+
+name = "Prohlad"
+age = 24
+cgpa = 3.75
+
+print(name)
+print(age)
+print(cgpa)
+
+# Q2. Create four different variables.
+
+name = "Prohlad"
+age = 24
+university = "AIUB"
+department = "CSE"
+
+print(name)
+print(age)
+print(university)
+print(department)
+
+# Q4. Create variables containing floating-point values.
+
+cgpa = 3.75
+temperature = 36.5
+price = 1250.75
+
+print(cgpa, temperature, price)
+
+# Q5. Store Boolean values.
+
+is_enrolled = True
+exam_completed = False
+
+print(is_enrolled)
+print(exam_completed)
+
+# Q6. Multiple assignment.
+
+name, age, department = "Prohlad", 24, "CSE"
+
+print(name)
+print(age)
+print(department)
+
+# Q8. Swap two variables using Python's tuple unpacking.
+
+a = 10
+b = 20
+
+a, b = b, a
+
+print("a =", a)
+print("b =", b)
+
+# Q9. Update the existing variable.
+
+balance = 1000
+
+balance = balance + 500
+
+print("Updated Balance is :", balance)
+
+# Q12. Demonstrate case sensitivity.
+
+age = 20
+Age = 25
+AGE = 30
+
+print(age)
+print(Age)
+print(AGE)
+
+# Q13. Invalid examples (do not execute these lines).
+
+# 2name = "Prohlad"       # Invalid: starts with a number
+# student name = "Prohlad"  # Invalid: contains a space
+# class = "CSE"           # Invalid: reserved keyword
+# first-name = "Prohlad"  # Invalid: hyphen is not allowed
+
+# Correct versions:
+
+name2 = "Prohlad"
+student_name = "Prohlad"
+class_name = "CSE"
+first_name = "Prohlad"
+
+print(name2, student_name, class_name, first_name)
+
+# Q15. Import the keyword module and display Python keywords.
+
+import keyword
+
+print(keyword.kwlist)
+
+# Q20. Demonstrate complex numbers.
+
+number = 5 + 3j
+
+print(number)
+print(number.real)
+print(number.imag)
+
+print(type(number))
+
+# Q21. Demonstrate a list.
+
+student = ["Prohlad", 24, 3.75, True]
+
+print(student)
+print(type(student))
+
+# Q27. Use type() to identify data types.
+
+name = "Python"
+age = 24
+cgpa = 3.75
+is_student = True
+numbers = [10, 20, 30]
+
+print(type(name))
+print(type(age))
+print(type(cgpa))
+print(type(is_student))
+print(type(numbers))
+
+# Q28. Use isinstance() to check data types.
+
+age = 24
+name = "Prohlad"
+cgpa = 3.75
+
+print(isinstance(age, int))
+print(isinstance(name, str))
+print(isinstance(cgpa, float))
+print(isinstance(age, str))
+
+# Q30. Inspect the data types of list elements.
+
+data = [100, 25.5, "Python", True, None, 5 + 3j]
+
+for item in data:
+    print(item, "->", type(item).__name__)
+# Q33. Demonstrate dynamic typing.
+
+value = 100
+print(value, type(value))
+
+value = "Python"
+print(value, type(value))
+
+value = 25.5
+print(value, type(value))
+
+value = True
+print(value, type(value))
+
+# Q37. Use del to delete a variable.
+
+name = "Prohlad"
+
+print(name)
+
+del name
+
+# Q38. Understand variable references.
+
+a = 100
+b = a
+
+print("Before reassignment:")
+print("a =", a)
+print("b =", b)
+
+b = 200
+
+print("After reassignment:")
+print("a =", a)
+print("b =", b)
+
+# Q40. Understand equality and identity.
+
+a = [10, 20, 30]
+b = [10, 20, 30]
+
+print(a == b)
+print(a is b)
+
+# Q50. Demonstrate frozenset.
+
+numbers = frozenset([10, 20, 30, 20])
+
+print(numbers)
+print(type(numbers))
+
+
+# Q54. Compare different empty or false-like values.
+
+a = None
+b = ""
+c = []
+d = 0
+e = False
+
+print(a, type(a))
+print(b, type(b))
+print(c, type(c))
+print(d, type(d))
+print(e, type(e))
+
+# Q58. Use math.isclose() for approximate comparison.
+
+import math
+
+a = 0.1 + 0.2
+b = 0.3
+
+print(math.isclose(a, b))
+
+# Q59. Demonstrate infinity.
+
+positive_inf = float("inf")
+negative_inf = float("-inf")
+
+print(positive_inf)
+print(negative_inf)
+
+print(positive_inf > 1000000)
+print(negative_inf < -1000000)
+
+# Q64. Inspect variable annotations.
+
+name: str = "Prohlad"
+age: int = 24
+cgpa: float = 3.75
+
+print(__annotations__)
+
+
+# Q67. Demonstrate global and local scope.
+
+name = "Prohlad"  # Global variable
+
+def display_name():
+    age = 24  # Local variable
+    print(name)
+    print(age)
+
+display_name()
+
+# Real worl problem solving
+# Q70. Build a student profile.
+
+student_name = "Prohlad Chandra Das"
+student_id = 101
+age = 24
+cgpa = 3.60
+is_graduated = True
+skills = ["Python", "SQL", "Excel", "Power BI"]
+
+student = {
+    "name": student_name,
+    "id": student_id,
+    "age": age,
+    "cgpa": cgpa,
+    "graduated": is_graduated,
+    "skills": skills
+}
+
+print("=" * 45)
+print("STUDENT PROFILE")
+print("=" * 45)
+
+for key, value in student.items():
+    print(f"{key.title():<15}: {value}")
+
+print("=" * 45)
+
+# Q72. Calculate the total inventory value.
+
+products = {
+    "Laptop": {
+        "price": 65000,
+        "stock": 5
+    },
+    "Mouse": {
+        "price": 800,
+        "stock": 20
+    },
+    "Keyboard": {
+        "price": 1500,
+        "stock": 10
+    }
+}
+
+total_inventory_value = 0
+
+for product, details in products.items():
+    product_value = details["price"] * details["stock"]
+    total_inventory_value += product_value
+
+    print(f"{product}: BDT {product_value:,}")
+
+print("-" * 40)
+print(f"Total Inventory: BDT {total_inventory_value:,}")
+
+
